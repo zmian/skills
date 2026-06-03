@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS Web Native Shell"
+  short_description: "Wrap web apps in native iOS shells"
+  default_prompt: "Use $ios-web-native-shell to audit this iOS web container and produce a reusable native shell implementation plan."
