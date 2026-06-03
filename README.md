@@ -4,7 +4,7 @@ Reusable Codex skills.
 
 ## Skills
 
-- `ios-web-native-shell`: Audit, design, document, or implement native iOS shells for existing web apps using `WKWebView`.
+- `skills/ios-web-native-shell`: Audit, design, document, or implement native iOS shells for existing web apps using `WKWebView`.
 
 ## Install
 
@@ -13,14 +13,14 @@ Clone this repo and symlink the skill into your Codex skills directory:
 ```bash
 git clone https://github.com/zmian/skills.git ~/dev/skills
 mkdir -p ~/.codex/skills
-ln -s ~/dev/skills/ios-web-native-shell ~/.codex/skills/ios-web-native-shell
+ln -s ~/dev/skills/skills/ios-web-native-shell ~/.codex/skills/ios-web-native-shell
 ```
 
 If you prefer copying instead of symlinking:
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R ios-web-native-shell ~/.codex/skills/
+cp -R skills/ios-web-native-shell ~/.codex/skills/
 ```
 
 ## Use
