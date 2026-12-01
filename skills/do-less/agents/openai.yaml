@@ -1,0 +1,4 @@
+interface:
+  display_name: "Do Less"
+  short_description: "Build and clean up UI with restrained design rules"
+  default_prompt: "Use $do-less to review and clean up this interface, including its charts, then verify the result visually."
