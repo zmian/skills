@@ -1,0 +1,4 @@
+interface:
+  display_name: "Primetime"
+  short_description: "Coordinate UI craft, staged demos, and design decisions"
+  default_prompt: "Use $primetime to choose the right design guidance for this interface and its demos, resolve conflicts, and verify the rendered result."

@@ -5,3 +5,6 @@
 # Local packaged copies of skills.
 *.tar.gz
 *.zip
+
+# Local research and scratch files.
+work/
